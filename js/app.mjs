@@ -32,19 +32,31 @@ for (const dialog of document.querySelectorAll("dialog")) {
   });
 }
 
-for (const [link, dialog] of [
-  [byId("download-pack"), byId("pack-downloads")],
-  [byId("use-pack"), setup],
-]) {
-  if (typeof dialog.showModal !== "function") continue;
-  link.setAttribute("aria-haspopup", "dialog");
-  link.addEventListener("click", event => {
+const usePack = byId("use-pack");
+if (typeof setup.showModal === "function") {
+  usePack.setAttribute("aria-haspopup", "dialog");
+  usePack.addEventListener("click", event => {
     if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    link.focus({ preventScroll: true });
-    dialog.showModal();
+    usePack.focus({ preventScroll: true });
+    setup.showModal();
   });
 }
+
+const packFormats = byId("pack-formats");
+const packFormatsTrigger = packFormats.querySelector("summary");
+document.addEventListener("click", event => {
+  if (!packFormats.contains(event.target)) packFormats.open = false;
+});
+document.addEventListener("focusin", event => {
+  if (!packFormats.contains(event.target)) packFormats.open = false;
+});
+packFormats.addEventListener("keydown", event => {
+  if (event.key !== "Escape" || !packFormats.open) return;
+  event.preventDefault();
+  packFormats.open = false;
+  packFormatsTrigger.focus();
+});
 
 const setupTabs = [...setup.querySelectorAll('[role="tab"]')];
 function selectSetupTab(selected) {

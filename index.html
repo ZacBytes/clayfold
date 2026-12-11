@@ -82,10 +82,17 @@
         <h1 id="hero-title">Clayfold</h1>
         <p>Clay-style 3D icons for apps and websites.</p>
         <div class="hero-actions">
-          <a id="download-pack" class="button solid" href="https://github.com/ZacBytes/clayfold/releases/tag/v1.2.1">
+          <a class="button solid" href="https://github.com/ZacBytes/clayfold/releases/download/v1.2.1/clayfold-webp.zip">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg>
             Download pack
           </a>
+          <details id="pack-formats" class="more-formats">
+            <summary class="button">More formats <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <div class="pack-format-links">
+              <a href="https://github.com/ZacBytes/clayfold/releases/download/v1.2.1/clayfold-png.zip">PNG ZIP</a>
+              <a href="https://github.com/ZacBytes/clayfold/releases/download/v1.2.1/clayfold-svg.zip">SVG ZIP</a>
+            </div>
+          </details>
           <a id="use-pack" class="button use-pack" href="./about.html#use-clayfold">Use Clayfold</a>
         </div>
       </div>
@@ -140,26 +147,6 @@
   </main>
 
   <footer class="footer wrap"><span>Clayfold</span><a href="./about.html">Usage and licensing</a></footer>
-
-  <dialog id="pack-downloads" aria-labelledby="pack-title" aria-describedby="pack-description">
-    <div class="dialog-inner pack-body">
-      <form method="dialog">
-        <button type="submit" class="icon-button close" aria-label="Close downloads"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
-      </form>
-      <h2 id="pack-title">Download the full pack</h2>
-      <p id="pack-description">Each ZIP includes all 704 icons, the catalog, and the artwork license.</p>
-      <div class="detail-actions download-actions" role="group" aria-label="Download formats">
-        <a class="button solid" href="https://github.com/ZacBytes/clayfold/releases/download/v1.2.1/clayfold-webp.zip">Download WebP ZIP</a>
-        <details class="more-formats">
-          <summary class="button">More formats <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
-          <div class="detail-actions">
-            <a class="button" href="https://github.com/ZacBytes/clayfold/releases/download/v1.2.1/clayfold-png.zip">PNG ZIP</a>
-            <a class="button" href="https://github.com/ZacBytes/clayfold/releases/download/v1.2.1/clayfold-svg.zip">SVG ZIP</a>
-          </div>
-        </details>
-      </div>
-    </div>
-  </dialog>
 
   <dialog id="use-clayfold" aria-labelledby="use-title">
     <div class="dialog-inner pack-body setup-body">
