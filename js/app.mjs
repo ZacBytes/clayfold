@@ -299,6 +299,7 @@ function showIcon(icon, addHash = true) {
   byId("detail-art").dataset.category = icon.category;
   byId("detail-preview").alt = icon.label;
   byId("detail-preview").src = asset(icon, "svg");
+  byId("icon-formats").open = false;
   for (const format of ["svg", "png", "webp"]) {
     const link = byId("download-" + format);
     link.href = asset(icon, format);

@@ -23,7 +23,14 @@
 
 Each archive includes all 704 icons, including 200 country flags, with the catalog and artwork license.
 
-[PNG ZIP](https://github.com/ZacBytes/clayfold/releases/download/v1.2.1/clayfold-png.zip) · [WebP ZIP](https://github.com/ZacBytes/clayfold/releases/download/v1.2.1/clayfold-webp.zip) · [SVG ZIP](https://github.com/ZacBytes/clayfold/releases/download/v1.2.1/clayfold-svg.zip)
+[**Download WebP ZIP**](https://github.com/ZacBytes/clayfold/releases/download/v1.2.1/clayfold-webp.zip)
+
+<details>
+<summary>More formats</summary>
+
+[PNG ZIP](https://github.com/ZacBytes/clayfold/releases/download/v1.2.1/clayfold-png.zip) · [SVG ZIP](https://github.com/ZacBytes/clayfold/releases/download/v1.2.1/clayfold-svg.zip)
+
+</details>
 
 ## Install with npm
 

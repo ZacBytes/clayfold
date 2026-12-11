@@ -148,10 +148,15 @@
       </form>
       <h2 id="pack-title">Download the full pack</h2>
       <p id="pack-description">Each ZIP includes all 704 icons, the catalog, and the artwork license.</p>
-      <div class="detail-actions">
-        <a class="button" href="https://github.com/ZacBytes/clayfold/releases/download/v1.2.1/clayfold-png.zip">PNG ZIP</a>
-        <a class="button" href="https://github.com/ZacBytes/clayfold/releases/download/v1.2.1/clayfold-webp.zip">WebP ZIP</a>
-        <a class="button" href="https://github.com/ZacBytes/clayfold/releases/download/v1.2.1/clayfold-svg.zip">SVG ZIP</a>
+      <div class="detail-actions download-actions" role="group" aria-label="Download formats">
+        <a class="button solid" href="https://github.com/ZacBytes/clayfold/releases/download/v1.2.1/clayfold-webp.zip">Download WebP ZIP</a>
+        <details class="more-formats">
+          <summary class="button">More formats <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="detail-actions">
+            <a class="button" href="https://github.com/ZacBytes/clayfold/releases/download/v1.2.1/clayfold-png.zip">PNG ZIP</a>
+            <a class="button" href="https://github.com/ZacBytes/clayfold/releases/download/v1.2.1/clayfold-svg.zip">SVG ZIP</a>
+          </div>
+        </details>
       </div>
     </div>
   </dialog>
@@ -228,14 +233,19 @@ Implement the icons and verify that they load in the intended UI.</textarea>
         <p id="detail-description" class="detail-description"></p>
         <p class="detail-format">256 × 256 artwork <a href="./about.html#formats">About the SVG format</a></p>
         <div class="detail-actions" role="group" aria-label="Copy icon">
-          <button type="button" id="copy-svg" data-copy-icon="SVG" class="button solid"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 4H6a2 2 0 0 0-2 2v10"/></svg>Copy SVG</button>
+          <button type="button" id="copy-svg" data-copy-icon="SVG" class="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 4H6a2 2 0 0 0-2 2v10"/></svg>Copy SVG</button>
           <button type="button" data-copy-icon="Icon ID" class="button">Copy icon ID</button>
           <button type="button" data-copy-icon="Image URL" class="button">Copy image URL</button>
         </div>
-        <div class="detail-actions" role="group" aria-label="Download icon">
-          <a id="download-svg" class="button" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg>Download SVG</a>
-          <a id="download-png" class="button" download>PNG</a>
-          <a id="download-webp" class="button" download>WebP</a>
+        <div class="detail-actions download-actions" role="group" aria-label="Download icon">
+          <a id="download-webp" class="button solid" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg>Download WebP</a>
+          <details id="icon-formats" class="more-formats">
+            <summary class="button">More formats <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <div class="detail-actions">
+              <a id="download-png" class="button" download>PNG</a>
+              <a id="download-svg" class="button" download>SVG</a>
+            </div>
+          </details>
         </div>
         <p id="copy-status" class="copy-status" role="status"></p>
         <textarea id="copy-source" class="copy-source" aria-label="Icon source for manual copying" readonly hidden></textarea>
